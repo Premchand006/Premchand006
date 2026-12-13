@@ -13,8 +13,8 @@
 ```javascript
 const intro = {
     name: "Korukonda L K M Prem Chand",
-    exp: "Ex FAE-AI/ML Intern at SiMa.ai",
-    curr_loc: "Kakinada, AP, 🇮🇳",
+    exp: "TAC Intern at Arista Networks",
+    curr_loc: "Pune, Maharashtra, 🇮🇳",
     
     education: {
         degree: "B.Tech",
